@@ -1,11 +1,11 @@
 source 'https://rubygems.org'
 
 # Default
-gem 'rails', '4.2.0'
+gem 'rails', '8.1.3'
 
-gem 'jbuilder', '~> 2.0'
+gem 'jbuilder', '~> 2.14'
 gem 'jquery-rails'
-gem 'sass-rails', '~> 5.0'
+gem 'sass-rails', '~> 5.1'
 gem 'turbolinks'
 gem 'uglifier', '>= 1.3.0'
 
